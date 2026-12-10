@@ -27,11 +27,11 @@
 <meta property="og:description" content="MAT工具进行内存泄露分析添加java应用启动参数示例： 123456789# 创建gc日志和headDump目录# 创建gclog日志文件存储目录mkdir -p &#x2F;home&#x2F;infoepoch&#x2F;app&#x2F;gclogchmod 777 &#x2F;home&#x2F;infoepoch&#x2F;app&#x2F;gclog# 创建dump文件存储目录mkdir -p &#x2F;home&#x2F;infoepoch&#x2F;app&#x2F;headDumpLogchm">
 <meta property="og:locale" content="zh_CN">
 <meta property="og:image" content="http://example.com/2026/12/10/%E8%BF%90%E7%BB%B4/mat%E5%86%85%E5%AD%98%E6%B3%84%E9%9C%B2%E5%88%86%E6%9E%90/image-20261210162237626.png">
-<meta property="og:image" content="http://example.com/2026/12/10/%E8%BF%90%E7%BB%B4/mat%E5%86%85%E5%AD%98%E6%B3%84%E9%9C%B2%E5%88%86%E6%9E%90/1545382-20231114103821659-334943232.png">
+<meta property="og:image" content="http://example.com/2026/12/10/%E8%BF%90%E7%BB%B4/mat%E5%86%85%E5%AD%98%E6%B3%84%E9%9C%B2%E5%88%86%E6%9E%90/image-20261210164048959.png">
 <meta property="og:image" content="http://example.com/2026/12/10/%E8%BF%90%E7%BB%B4/mat%E5%86%85%E5%AD%98%E6%B3%84%E9%9C%B2%E5%88%86%E6%9E%90/1545382-20210624185826969-1110327261.png">
-<meta property="og:image" content="http://example.com/2026/12/10/%E8%BF%90%E7%BB%B4/mat%E5%86%85%E5%AD%98%E6%B3%84%E9%9C%B2%E5%88%86%E6%9E%90/1545382-20210624185846538-1885805862.png">
+<meta property="og:image" content="http://example.com/2026/12/10/%E8%BF%90%E7%BB%B4/mat%E5%86%85%E5%AD%98%E6%B3%84%E9%9C%B2%E5%88%86%E6%9E%90/1545382-20210624185846538-1885805862-20261210164537948.png">
 <meta property="article:published_time" content="2026-12-10T08:13:08.000Z">
-<meta property="article:modified_time" content="2026-12-10T08:34:01.595Z">
+<meta property="article:modified_time" content="2026-12-10T08:45:41.413Z">
 <meta property="article:author" content="John Doe">
 <meta property="article:tag" content="mat">
 <meta name="twitter:card" content="summary_large_image">
@@ -312,11 +312,11 @@
 </blockquote>
 <p><img src="/2026/12/10/%E8%BF%90%E7%BB%B4/mat%E5%86%85%E5%AD%98%E6%B3%84%E9%9C%B2%E5%88%86%E6%9E%90/image-20261210162237626.png" srcset="/img/loading.gif" lazyload alt="image-20261210162237626"></p>
 <p>修改 MemoryAnalyzer.ini配置文件，默认是-Xmx1024m，这代表MAT的最大内存大小，根据具体分析的dump文件大小来做适当调整。</p>
-<h2 id="MAT分析dump文件"><a href="#MAT分析dump文件" class="headerlink" title="MAT分析dump文件"></a>MAT分析dump文件</h2><p><img src="/2026/12/10/%E8%BF%90%E7%BB%B4/mat%E5%86%85%E5%AD%98%E6%B3%84%E9%9C%B2%E5%88%86%E6%9E%90/1545382-20231114103821659-334943232.png" srcset="/img/loading.gif" lazyload alt="image"></p>
+<h2 id="MAT分析dump文件"><a href="#MAT分析dump文件" class="headerlink" title="MAT分析dump文件"></a>MAT分析dump文件</h2><p><img src="/2026/12/10/%E8%BF%90%E7%BB%B4/mat%E5%86%85%E5%AD%98%E6%B3%84%E9%9C%B2%E5%88%86%E6%9E%90/image-20261210164048959.png" srcset="/img/loading.gif" lazyload alt="image-20261210164048959"></p>
 <p>点击file - 导出dump文件，进行导入</p>
 <p><img src="/2026/12/10/%E8%BF%90%E7%BB%B4/mat%E5%86%85%E5%AD%98%E6%B3%84%E9%9C%B2%E5%88%86%E6%9E%90/1545382-20210624185826969-1110327261.png" srcset="/img/loading.gif" lazyload alt="image"></p>
 <p>选择leak suspects report选项进行泄露分析，</p>
-<p><img src="/2026/12/10/%E8%BF%90%E7%BB%B4/mat%E5%86%85%E5%AD%98%E6%B3%84%E9%9C%B2%E5%88%86%E6%9E%90/1545382-20210624185846538-1885805862.png" srcset="/img/loading.gif" lazyload alt="image"></p>
+<p><img src="/2026/12/10/%E8%BF%90%E7%BB%B4/mat%E5%86%85%E5%AD%98%E6%B3%84%E9%9C%B2%E5%88%86%E6%9E%90/1545382-20210624185846538-1885805862-20261210164537948.png" srcset="/img/loading.gif" lazyload alt="image"></p>
 <p>在 MAT 中：</p>
 <ol>
 <li>点击顶部菜单 <code>Query Browser</code>。</li>
