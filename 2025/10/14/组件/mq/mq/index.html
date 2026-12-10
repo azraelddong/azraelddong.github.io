@@ -19,12 +19,12 @@
   <meta name="author" content="John Doe">
   <meta name="keywords" content="">
   
-    <meta name="description" content="手写分布式消息队列中间件各个消息队列中间件RabbitMQ原理rabbitmq消息发送大概链路所示：  rabbitmq分发的几种模式 Fanout类型 可以理解为广播模式。   Direct类型 根据RoutingKey路由到对应指定的队列上   Topic类型 根据通配符匹配到对应的队列上    错误消息消息消费失败，会被投递到死信队列中，过一段时间再进行消费。  顺序消费设计使用单队列，多进">
+    <meta name="description" content="手写分布式消息队列中间件各个消息队列中间件RabbitMQ原理核心组件：  producer broker queue consumer  rabbitmq消息发送大概链路所示：  rabbitmq分发的几种模式 Fanout类型 可以理解为广播模式。   Direct类型 根据RoutingKey路由到对应指定的队列上   Topic类型 根据通配符匹配到对应的队列上    错误消息消息消费失败">
 <meta property="og:type" content="article">
 <meta property="og:title" content="分布式消息队列中间件">
 <meta property="og:url" content="http://example.com/2025/10/14/%E7%BB%84%E4%BB%B6/mq/mq/index.html">
 <meta property="og:site_name" content="Caddy博客">
-<meta property="og:description" content="手写分布式消息队列中间件各个消息队列中间件RabbitMQ原理rabbitmq消息发送大概链路所示：  rabbitmq分发的几种模式 Fanout类型 可以理解为广播模式。   Direct类型 根据RoutingKey路由到对应指定的队列上   Topic类型 根据通配符匹配到对应的队列上    错误消息消息消费失败，会被投递到死信队列中，过一段时间再进行消费。  顺序消费设计使用单队列，多进">
+<meta property="og:description" content="手写分布式消息队列中间件各个消息队列中间件RabbitMQ原理核心组件：  producer broker queue consumer  rabbitmq消息发送大概链路所示：  rabbitmq分发的几种模式 Fanout类型 可以理解为广播模式。   Direct类型 根据RoutingKey路由到对应指定的队列上   Topic类型 根据通配符匹配到对应的队列上    错误消息消息消费失败">
 <meta property="og:locale" content="zh_CN">
 <meta property="og:image" content="http://example.com/2025/10/14/%E7%BB%84%E4%BB%B6/mq/mq/image-20251014224845284.png">
 <meta property="og:image" content="http://example.com/2025/10/14/%E7%BB%84%E4%BB%B6/mq/mq/image-20251014225416900.png">
@@ -55,7 +55,7 @@
 <meta property="og:image" content="http://example.com/2025/10/14/%E7%BB%84%E4%BB%B6/mq/mq/image-20251016155356397.png">
 <meta property="og:image" content="http://example.com/2025/10/14/%E7%BB%84%E4%BB%B6/mq/mq/image-20251016155713539.png">
 <meta property="article:published_time" content="2025-10-14T14:40:46.000Z">
-<meta property="article:modified_time" content="2025-10-16T07:57:37.888Z">
+<meta property="article:modified_time" content="2026-07-06T06:22:14.714Z">
 <meta property="article:author" content="John Doe">
 <meta property="article:tag" content="mq">
 <meta name="twitter:card" content="summary_large_image">
@@ -321,7 +321,14 @@
             
               <div class="markdown-body">
                 
-                <h1 id="手写分布式消息队列中间件"><a href="#手写分布式消息队列中间件" class="headerlink" title="手写分布式消息队列中间件"></a>手写分布式消息队列中间件</h1><h2 id="各个消息队列中间件"><a href="#各个消息队列中间件" class="headerlink" title="各个消息队列中间件"></a>各个消息队列中间件</h2><h3 id="RabbitMQ原理"><a href="#RabbitMQ原理" class="headerlink" title="RabbitMQ原理"></a>RabbitMQ原理</h3><p>rabbitmq消息发送大概链路所示：</p>
+                <h1 id="手写分布式消息队列中间件"><a href="#手写分布式消息队列中间件" class="headerlink" title="手写分布式消息队列中间件"></a>手写分布式消息队列中间件</h1><h2 id="各个消息队列中间件"><a href="#各个消息队列中间件" class="headerlink" title="各个消息队列中间件"></a>各个消息队列中间件</h2><h3 id="RabbitMQ原理"><a href="#RabbitMQ原理" class="headerlink" title="RabbitMQ原理"></a>RabbitMQ原理</h3><p>核心组件：</p>
+<ul>
+<li>producer</li>
+<li>broker</li>
+<li>queue</li>
+<li>consumer</li>
+</ul>
+<p>rabbitmq消息发送大概链路所示：</p>
 <p><img src="/2025/10/14/%E7%BB%84%E4%BB%B6/mq/mq/image-20251014224845284.png" srcset="/img/loading.gif" lazyload alt="image-20251014224845284"></p>
 <h4 id="rabbitmq分发的几种模式"><a href="#rabbitmq分发的几种模式" class="headerlink" title="rabbitmq分发的几种模式"></a>rabbitmq分发的几种模式</h4><ul>
 <li><p>Fanout类型</p>
